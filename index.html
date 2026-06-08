@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>灵感笔耕 - AI写手内容分发平台</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo" onclick="showPage('landing')">
+        <span class="logo-icon">✍️</span>
+        <span class="logo-text">灵感笔耕</span>
+      </div>
+      <div class="nav-links">
+        <a href="#" onclick="showPage('landing')">首页</a>
+        <a href="#" onclick="showPage('dashboard')" id="nav-dashboard" style="display:none;">我的内容</a>
+        <a href="#" onclick="openAdminPanel()" id="nav-admin" style="display:none;" title="邀请码管理">🔐 管理</a>
+        <button class="btn btn-outline nav-btn" id="nav-login-btn" onclick="showLoginModal()">登录 / 注册</button>
+        <div class="user-info" id="nav-user-info" style="display:none;">
+          <span class="user-avatar" id="nav-user-avatar">👤</span>
+          <span class="user-name" id="nav-user-name"></span>
+          <button class="btn btn-ghost" onclick="logout()">退出</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== 着陆页 ========== -->
+  <section id="page-landing" class="page active">
+    <!-- Hero 区域 -->
+    <div class="hero">
+      <div class="hero-bg">
+        <div class="floating-card card-1">📝 小红书爆款文案</div>
+        <div class="floating-card card-2">🎨 创意种草笔记</div>
+        <div class="floating-card card-3">💡 热点话题素材</div>
+        <div class="floating-card card-4">📊 数据驱动选题</div>
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="gradient-text">AI 驱动的内容引擎</span><br>
+          为小红书写手提供<span class="highlight">每日灵感</span>
+        </h1>
+        <p class="hero-subtitle">使用邀请码，每天免费领取 <strong>5篇</strong> AI 精选优质内容，涵盖文案、选题、热点、创意，助你创作无忧。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg pulse-btn" onclick="showLoginModal()">
+            🚀 立即开始
+          </button>
+          <button class="btn btn-secondary btn-lg" onclick="scrollToFeatures()">
+            了解更多 ↓
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">12,000+</span>
+            <span class="stat-label">活跃写手</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">50,000+</span>
+            <span class="stat-label">已分发内容</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">98%</span>
+            <span class="stat-label">满意度</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 功能特性 -->
+    <div class="features-section" id="features">
+      <h2 class="section-title">为什么选择 <span class="brand-color">灵感笔耕</span></h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🤖</div>
+          <h3>AI 智能生成</h3>
+          <p>基于大语言模型，自动生成高质量、多样化的原创内容，涵盖小红书热门赛道。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎲</div>
+          <h3>随机推送机制</h3>
+          <p>每日随机从海量内容池中抽取 N 篇推送给每位写手，保证公平性与新鲜感。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎫</div>
+          <h3>邀请码制度</h3>
+          <p>使用专属邀请码激活账户，每天稳定获得 5 篇精选内容，简单高效。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>多端适配</h3>
+          <p>完美支持桌面端与移动端，随时随地查看和领取你的专属内容。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏷️</div>
+          <h3>多标签分类</h3>
+          <p>内容覆盖美食、美妆、旅行、数码、穿搭等全品类，精准匹配你的写作方向。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>即时领取</h3>
+          <p>一键领取当日内容，支持在线阅读、复制全文，无缝衔接你的创作流程。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 使用流程 -->
+    <div class="how-it-works">
+      <h2 class="section-title">三步开启创作之旅</h2>
+      <div class="steps-container">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-icon">🔑</div>
+          <h3>输入邀请码</h3>
+          <p>获取专属邀请码，在平台完成注册激活</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-icon">📥</div>
+          <h3>每日领取</h3>
+          <p>每天登录即可领取 5 篇 AI 精选原创内容</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-icon">✨</div>
+          <h3>自由创作</h3>
+          <p>参考内容灵感，产出高质量的小红书笔记</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA 区域 -->
+    <div class="cta-section">
+      <h2>准备好提升你的创作效率了吗？</h2>
+      <p>加入数千名写手的行列，让 AI 成为你的创作助手</p>
+      <button class="btn btn-primary btn-lg" onclick="showLoginModal()">
+        免费开始使用 →
+      </button>
+    </div>
+  </section>
+
+  <!-- ========== 管理员后台页面 ========== -->
+  <section id="page-admin" class="page">
+    <div class="admin-container">
+      <!-- 管理员顶栏 -->
+      <header class="admin-header">
+        <div class="admin-header-left">
+          <span class="admin-logo">🔐</span>
+          <h1>邀请码管理中心</h1>
+        </div>
+        <div class="admin-header-right">
+          <span class="admin-badge">管理员模式</span>
+          <button class="btn btn-outline" onclick="showPage('dashboard')">← 返回仪表盘</button>
+        </div>
+      </header>
+
+      <!-- 统计概览 -->
+      <div class="admin-stats-grid">
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:rgba(255,36,66,0.15);color:#ff2442;">🎫</div>
+          <div class="admin-stat-info">
+            <span class="admin-stat-number" id="stat-total-codes">0</span>
+            <span class="admin-stat-label">总邀请码数</span>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:rgba(34,197,94,0.15);color:#22c55e;">✅</div>
+          <div class="admin-stat-info">
+            <span class="admin-stat-number" id="stat-active-codes">0</span>
+            <span class="admin-stat-label">可用码</span>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:rgba(59,130,246,0.15);color:#3b82f6;">👥</div>
+          <div class="admin-stat-info">
+            <span class="admin-stat-number" id="stat-used-codes">0</span>
+            <span class="admin-stat-label">已使用</span>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:rgba(107,114,128,0.15);color:#6b7280;">🚫</div>
+          <div class="admin-stat-info">
+            <span class="admin-stat-number" id="stat-disabled-codes">0</span>
+            <span class="admin-stat-label">已禁用</span>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:rgba(168,85,247,0.15);color:#a855f7;">📊</div>
+          <div class="admin-stat-info">
+            <span class="admin-stat-number" id="stat-total-users">0</span>
+            <span class="admin-stat-label">注册用户</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 操作区：生成邀请码 -->
+      <div class="admin-generate-section">
+        <h2>🎫 生成新邀请码</h2>
+        <div class="generate-form">
+          <div class="generate-field">
+            <label>生成数量</label>
+            <input type="number" id="gen-count" class="form-input" value="5" min="1" max="50" placeholder="1-50">
+          </div>
+          <div class="generate-field">
+            <label>邀请码类型</label>
+            <select id="gen-type" class="form-input">
+              <option value="once">一次性（使用后即失效）</option>
+              <option value="reuse">可复用（可被多人使用）</option>
+              <option value="vip">VIP码（每日10篇配额）</option>
+            </select>
+          </div>
+          <div class="generate-field">
+            <label>备注（可选）</label>
+            <input type="text" id="gen-note" class="form-input" placeholder="如：用于小红书写作群、内部测试等">
+          </div>
+          <button class="btn btn-primary btn-lg" onclick="generateInviteCodes()">
+            ✨ 批量生成
+          </button>
+        </div>
+      </div>
+
+      <!-- 邀请码列表 -->
+      <div class="admin-code-list-section">
+        <div class="code-list-header">
+          <h2>📋 邀请码列表</h2>
+          <div class="code-list-actions">
+            <select class="filter-select" id="admin-code-filter" onchange="renderAdminCodeList()">
+              <option value="all">全部状态</option>
+              <option value="active">可用</option>
+              <option value="used">已使用</option>
+              <option value="disabled">已禁用</option>
+            </select>
+            <select class="filter-select" id="admin-type-filter" onchange="renderAdminCodeList()">
+              <option value="all">全部类型</option>
+              <option value="once">一次性</option>
+              <option value="reuse">可复用</option>
+              <option value="vip">VIP码</option>
+            </select>
+            <button class="btn btn-secondary btn-sm" onclick="exportCodes()">📤 导出</button>
+          </div>
+        </div>
+        <div class="admin-table-wrapper">
+          <table class="admin-table" id="admin-code-table">
+            <thead>
+              <tr>
+                <th>邀请码</th>
+                <th>类型</th>
+                <th>状态</th>
+                <th>使用者</th>
+                <th>注册时间</th>
+                <th>备注</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="admin-code-tbody">
+              <!-- 动态渲染 -->
+            </tbody>
+          </table>
+        </div>
+        <div class="empty-hint" id="admin-empty-hint" style="display:none;">
+          <p>📭 暂无邀请码，点击上方按钮生成</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 仪表盘页面 ========== -->
+  <section id="page-dashboard" class="page">
+    <div class="dashboard-container">
+      <!-- 左侧边栏 -->
+      <aside class="sidebar">
+        <div class="sidebar-user">
+          <div class="sidebar-avatar" id="sidebar-avatar">👤</div>
+          <div class="sidebar-user-info">
+            <h4 id="sidebar-username">用户名</h4>
+            <span class="invite-code-badge" id="sidebar-invite-code">邀请码: ----</span>
+          </div>
+        </div>
+        <div class="sidebar-menu">
+          <button class="sidebar-item active" data-tab="today" onclick="switchTab('today')">
+            📅 今日内容
+          </button>
+          <button class="sidebar-item" data-tab="history" onclick="switchTab('history')">
+            📂 历史记录
+          </button>
+          <button class="sidebar-item" data-tab="profile" onclick="switchTab('profile')">
+            ⚙️ 账户设置
+          </button>
+          <button class="sidebar-item admin-entry" id="sidebar-admin-btn" onclick="openAdminPanel()" style="display:none;">
+            🔐 邀请码管理
+          </button>
+          <button class="sidebar-item wallet-entry" data-tab="wallet" onclick="switchTab('wallet')">
+            💰 我的钱包
+          </button>
+        </div>
+        <div class="daily-quota-card">
+          <div class="quota-header">
+            <span>🎯 今日配额</span>
+          </div>
+          <div class="quota-info">
+            <div class="quota-circle" id="quota-circle">
+              <svg viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="#e0e0e0" stroke-width="8"/>
+                <circle cx="50" cy="50" r="45" fill="none" stroke="url(#quotaGradient)" stroke-width="8"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round"
+                  id="quota-progress" transform="rotate(-90 50 50)"/>
+                <defs>
+                  <linearGradient id="quotaGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#ff2442"/>
+                    <stop offset="100%" stop-color="#ff6b35"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="quota-text">
+                <span class="quota-number" id="quota-remaining">5</span>
+                <span class="quota-total">/ 5</span>
+              </div>
+            </div>
+            <p class="quota-hint" id="quota-hint">今日还可领取 5 篇</p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 主内容区 -->
+      <main class="main-content">
+        <!-- 今日内容 Tab -->
+        <div class="tab-panel active" id="tab-today">
+          <div class="panel-header">
+            <h2>📅 今日内容推荐</h2>
+            <div class="panel-actions">
+              <span class="date-display" id="today-date"></span>
+              <button class="btn btn-primary" id="claim-all-btn" onclick="claimAllContent()">
+                🎁 一键领取全部
+              </button>
+            </div>
+          </div>
+          
+          <!-- 未领取状态 -->
+          <div class="unclaimed-state" id="unclaimed-state">
+            <div class="unclaimed-icon">🎁</div>
+            <h3>今日内容已准备就绪</h3>
+            <p>点击下方按钮领取你的 5 篇 AI 精选内容</p>
+            <button class="btn btn-primary btn-lg" onclick="claimAllContent()">
+              ✨ 领取今日内容
+            </button>
+          </div>
+
+          <!-- 内容卡片列表 -->
+          <div class="content-grid" id="content-grid" style="display:none;">
+            <!-- 动态渲染 -->
+          </div>
+        </div>
+
+        <!-- 历史记录 Tab -->
+        <div class="tab-panel" id="tab-history">
+          <div class="panel-header">
+            <h2>📂 历史领取记录</h2>
+            <div class="panel-actions">
+              <select class="filter-select" id="history-filter" onchange="filterHistory()">
+                <option value="all">全部分类</option>
+                <option value="美食">美食</option>
+                <option value="美妆">美妆</option>
+                <option value="旅行">旅行</option>
+                <option value="数码">数码</option>
+                <option value="穿搭">穿搭</option>
+                <option value="生活">生活</option>
+              </select>
+            </div>
+          </div>
+          <div class="history-list" id="history-list">
+            <!-- 动态渲染 -->
+          </div>
+        </div>
+
+        <!-- 账户设置 Tab -->
+        <div class="tab-panel" id="tab-profile">
+          <div class="panel-header">
+            <h2>⚙️ 账户设置</h2>
+          </div>
+          <div class="profile-card">
+            <div class="profile-field">
+              <label>用户名</label>
+              <input type="text" id="profile-username" class="form-input" placeholder="输入用户名">
+            </div>
+            <div class="profile-field">
+              <label>邀请码</label>
+              <input type="text" id="profile-invite-code" class="form-input" readonly disabled placeholder="邀请码不可修改">
+              <small class="field-hint">邀请码一旦绑定无法更改</small>
+            </div>
+            <div class="profile-field">
+              <label>偏好分类</label>
+              <div class="tag-selector" id="preference-tags">
+                <label class="tag-option"><input type="checkbox" value="美食"> 美食</label>
+                <label class="tag-option"><input type="checkbox" value="美妆"> 美妆</label>
+                <label class="tag-option"><input type="checkbox" value="旅行"> 旅行</label>
+                <label class="tag-option"><input type="checkbox" value="数码"> 数码</label>
+                <label class="tag-option"><input type="checkbox" value="穿搭"> 穿搭</label>
+                <label class="tag-option"><input type="checkbox" value="生活"> 生活</label>
+              </div>
+            </div>
+            <button class="btn btn-primary" onclick="saveProfile()">保存设置</button>
+          </div>
+        </div>
+
+        <!-- 钱包/结算中心 Tab -->
+        <div class="tab-panel" id="tab-wallet">
+          <div class="panel-header">
+            <h2>💰 我的钱包</h2>
+          </div>
+
+          <!-- 收益概览卡片 -->
+          <div class="wallet-overview">
+            <div class="wallet-balance-card">
+              <div class="balance-main">
+                <span class="balance-label">累计收益 (元)</span>
+                <span class="balance-amount" id="total-earnings">¥0.00</span>
+              </div>
+              <div class="balance-sub">
+                <div class="balance-item">
+                  <span class="b-label">可提现</span>
+                  <span class="b-value withdrawable" id="withdrawable-amount">¥0.00</span>
+                </div>
+                <div class="balance-divider"></div>
+                <div class="balance-item">
+                  <span class="b-label">冻结中</span>
+                  <span class="b-value frozen" id="frozen-amount">¥0.00</span>
+                </div>
+                <div class="balance-divider"></div>
+                <div class="balance-item">
+                  <span class="b-label">已提现</span>
+                  <span class="b-value withdrawn" id="withdrawn-total">¥0.00</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 快捷操作 -->
+            <div class="wallet-quick-actions">
+              <button class="btn btn-primary btn-lg wallet-withdraw-btn" onclick="showWithdrawModal()">
+                💸 申请提现
+              </button>
+              <div class="quick-stats">
+                <div class="qs-item">
+                  <span class="qs-num" id="stat-content-count">0</span>
+                  <span class="qs-label">领取内容数</span>
+                </div>
+                <div class="qs-item">
+                  <span class="qs-num" id="stat-checkin-days">0</span>
+                  <span class="qs-label">签到天数</span>
+                </div>
+                <div class="qs-item">
+                  <span class="qs-num" id="stat-pending-withdraw">0</span>
+                  <span class="qs-label">待审核</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 每日签到 -->
+          <div class="checkin-section">
+            <div class="checkin-card" id="checkin-card">
+              <div class="checkin-icon">📅</div>
+              <div class="checkin-info">
+                <h3>每日签到奖励</h3>
+                <p>每天签到领取 <strong>¥1.00</strong> 奖励金</p>
+              </div>
+              <button class="btn btn-primary" id="checkin-btn" onclick="dailyCheckin()">
+                ✋ 立即签到
+              </button>
+            </div>
+          </div>
+
+          <!-- 收益明细 -->
+          <div class="earnings-section">
+            <div class="earnings-header">
+              <h3>📊 收益明细</h3>
+              <select class="filter-select" id="earnings-filter" onchange="renderEarningsList()">
+                <option value="all">全部类型</option>
+                <option value="content_reward">内容收益</option>
+                <option value="checkin_bonus">签到奖励</option>
+                <option value="withdraw">提现</option>
+              </select>
+            </div>
+            <div class="earnings-list" id="earnings-list">
+              <div class="empty-hint" style="display:block;">
+                <p style="font-size:40px;margin-bottom:12px;">💰</p>
+                <p>暂无收益记录，领取内容或签到即可获得收益</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 提现记录 -->
+          <div class="withdraw-history-section">
+            <h3>🏦 提现记录</h3>
+            <div class="withdraw-list" id="withdraw-list">
+              <div class="empty-hint" style="display:block;">
+                <p style="font-size:40px;margin-bottom:12px;">📋</p>
+                <p>暂无提现记录</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- ========== 登录/注册弹窗 ========== -->
+  <div class="modal-overlay" id="login-modal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeLoginModal()">&times;</button>
+      <div class="modal-tabs">
+        <button class="modal-tab active" data-mode="login" onclick="switchAuthMode('login')">登录</button>
+        <button class="modal-tab" data-mode="register" onclick="switchAuthMode('register')">注册</button>
+      </div>
+      
+      <!-- 登录表单 -->
+      <form class="auth-form" id="login-form" onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label>邀请码</label>
+          <input type="text" id="login-invite-code" class="form-input" placeholder="请输入您的邀请码" required>
+        </div>
+        <div class="form-group">
+          <label>用户名</label>
+          <input type="text" id="login-username" class="form-input" placeholder="请输入用户名" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">登 录</button>
+      </form>
+
+      <!-- 注册表单 -->
+      <form class="auth-form" id="register-form" style="display:none;" onsubmit="handleRegister(event)">
+        <div class="form-group">
+          <label>邀请码</label>
+          <input type="text" id="reg-invite-code" class="form-input" placeholder="请输入邀请码（必填）" required>
+          <small class="field-hint">没有邀请码？请联系管理员获取</small>
+        </div>
+        <div class="form-group">
+          <label>设置用户名</label>
+          <input type="text" id="reg-username" class="form-input" placeholder="请设置您的用户名" required>
+        </div>
+        <div class="form-group">
+          <label>确认密码</label>
+          <input type="password" id="reg-password" class="form-input" placeholder="请设置密码（可选）" >
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">注 册</button>
+      </form>
+
+      <div class="demo-hint">
+        💡 管理员可在「邀请码管理」后台生成邀请码
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 内容详情弹窗 ========== -->
+  <div class="modal-overlay" id="content-modal">
+    <div class="modal modal-lg">
+      <button class="modal-close" onclick="closeContentModal()">&times;</button>
+      <div class="content-detail" id="content-detail">
+        <!-- 动态渲染 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 提现弹窗 ========== -->
+  <div class="modal-overlay" id="withdraw-modal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeWithdrawModal()">&times;</button>
+      <h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">💸 申请提现</h2>
+      <div class="withdraw-info-bar">
+        <span>可提现余额：</span>
+        <strong id="withdraw-modal-balance" style="color:#22c55e;font-size:18px;">¥0.00</strong>
+        <small style="color:var(--text-muted);margin-left:8px;">最低 ¥50</small>
+      </div>
+      <form class="auth-form" onsubmit="submitWithdraw(event)">
+        <div class="form-group">
+          <label>提现金额 (元)</label>
+          <input type="number" id="withdraw-amount" class="form-input" placeholder="请输入金额" min="50" step="0.01" required>
+          <div class="withdraw-quick-amounts">
+            <button type="button" class="quick-amount-btn" onclick="setWithdrawAmount(50)">¥50</button>
+            <button type="button" class="quick-amount-btn" onclick="setWithdrawAmount(100)">¥100</button>
+            <button type="button" class="quick-amount-btn" onclick="setWithdrawAmount(200)">¥200</button>
+            <button type="button" class="quick-amount-btn" onclick="setWithdrawAll()">全部</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>收款方式</label>
+          <select id="withdraw-method" class="form-input" required>
+            <option value="">请选择</option>
+            <option value="alipay">支付宝</option>
+            <option value="wechat">微信支付</option>
+            <option value="bank">银行卡</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>收款账号</label>
+          <input type="text" id="withdraw-account" class="form-input" placeholder="支付宝/微信号/银行卡号" required>
+        </div>
+        <div class="form-group">
+          <label>确认姓名</label>
+          <input type="text" id="withdraw-name" class="form-input" placeholder="真实姓名（用于打款核对）" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">提交提现申请</button>
+      </form>
+      <p class="withdraw-note">⏱ 提交后1-3个工作日内审核到账</p>
+    </div>
+  </div>
+
+  <!-- Toast 提示 -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2026 灵感笔耕 &middot; AI 写手内容分发平台</p>
+      <p class="footer-sub">让每一篇内容都充满灵感 ✨</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

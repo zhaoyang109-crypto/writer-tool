@@ -1,0 +1,922 @@
+{
+  "timestamp": "2026-06-08T02:16:34.788Z",
+  "summary": {
+    "total": 100,
+    "pass": 100,
+    "warn": 0,
+    "fail": 0,
+    "passRate": 100,
+    "avgScore": 85.7,
+    "totalForbiddenIssues": 0
+  },
+  "forbiddenDetails": {},
+  "qualityDistribution": {
+    "90-100": 5,
+    "80-89": 95,
+    "70-79": 0,
+    "60-69": 0,
+    "<60": 0
+  },
+  "contents": [
+    {
+      "index": 1,
+      "category": "美食",
+      "title": "自制｜，简单易学",
+      "wordCount": 300,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 2,
+      "category": "美妆",
+      "title": "好物分享｜学生党不踩雷",
+      "wordCount": 334,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 3,
+      "category": "旅行",
+      "title": "露营｜春日露营选址技巧",
+      "wordCount": 192,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 4,
+      "category": "数码",
+      "title": "电竞音质排名",
+      "wordCount": 224,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 5,
+      "category": "穿搭",
+      "title": "配饰魔法｜手表品味技巧",
+      "wordCount": 279,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 6,
+      "category": "生活",
+      "title": "书单推荐｜历史读后感",
+      "wordCount": 277,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 7,
+      "category": "美食",
+      "title": "探店｜排队也要吃的，绝了",
+      "wordCount": 304,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 8,
+      "category": "美妆",
+      "title": "好物分享｜平价不踩雷",
+      "wordCount": 342,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 9,
+      "category": "旅行",
+      "title": "路线规划",
+      "wordCount": 181,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 10,
+      "category": "数码",
+      "title": "智能手表推荐",
+      "wordCount": 235,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 11,
+      "category": "穿搭",
+      "title": "穿搭灵感｜苹果型搭配思路",
+      "wordCount": 294,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 12,
+      "category": "生活",
+      "title": "租房改造｜原木风花费明细",
+      "wordCount": 166,
+      "qualityScore": 84,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 13,
+      "category": "美食",
+      "title": "探店｜宝藏小店",
+      "wordCount": 305,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 14,
+      "category": "美妆",
+      "title": "好物分享｜国货之光盘点",
+      "wordCount": 331,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 15,
+      "category": "旅行",
+      "title": "油菜花地图",
+      "wordCount": 203,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 16,
+      "category": "数码",
+      "title": "智能手表推荐",
+      "wordCount": 236,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 17,
+      "category": "穿搭",
+      "title": "老钱风构建方法",
+      "wordCount": 290,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 18,
+      "category": "生活",
+      "title": "租房改造｜奶油风改造清单",
+      "wordCount": 161,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 19,
+      "category": "美食",
+      "title": "探店｜被低估的冲！",
+      "wordCount": 307,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 20,
+      "category": "美妆",
+      "title": "好物分享｜平价盘点",
+      "wordCount": 327,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 21,
+      "category": "旅行",
+      "title": "住宿推荐",
+      "wordCount": 187,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 22,
+      "category": "数码",
+      "title": "效率工具｜写作助手盘点",
+      "wordCount": 250,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 23,
+      "category": "穿搭",
+      "title": "穿搭灵感｜高个子穿搭公式",
+      "wordCount": 272,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 24,
+      "category": "生活",
+      "title": "书单推荐｜职场读后感",
+      "wordCount": 271,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 25,
+      "category": "美食",
+      "title": "探店｜网红店，绝了",
+      "wordCount": 314,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 26,
+      "category": "美妆",
+      "title": "护肤｜成分党推荐",
+      "wordCount": 331,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 27,
+      "category": "旅行",
+      "title": "露营｜夏日露营指南",
+      "wordCount": 196,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 28,
+      "category": "数码",
+      "title": "效率工具｜学生必备神器",
+      "wordCount": 239,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 29,
+      "category": "穿搭",
+      "title": "穿搭灵感｜标准身材显高技巧",
+      "wordCount": 288,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 30,
+      "category": "生活",
+      "title": "租房改造｜分享",
+      "wordCount": 262,
+      "qualityScore": 90,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 31,
+      "category": "美食",
+      "title": "探店｜排队也要吃的冲！",
+      "wordCount": 298,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 32,
+      "category": "美妆",
+      "title": "妆容｜初恋妆教程",
+      "wordCount": 337,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 33,
+      "category": "旅行",
+      "title": "薰衣草最佳观赏点",
+      "wordCount": 194,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 34,
+      "category": "数码",
+      "title": "有线续航能力",
+      "wordCount": 227,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 35,
+      "category": "穿搭",
+      "title": "配饰魔法｜丝巾系法指南",
+      "wordCount": 284,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 36,
+      "category": "生活",
+      "title": "自律生活｜学习可复制",
+      "wordCount": 279,
+      "qualityScore": 90,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 37,
+      "category": "美食",
+      "title": "探店｜老字号，值了",
+      "wordCount": 297,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 38,
+      "category": "美妆",
+      "title": "好物分享｜大牌平替不踩雷",
+      "wordCount": 334,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 39,
+      "category": "旅行",
+      "title": "枫叶花期预报",
+      "wordCount": 193,
+      "qualityScore": 84,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 40,
+      "category": "数码",
+      "title": "HiFi选购指南",
+      "wordCount": 234,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 41,
+      "category": "穿搭",
+      "title": "穿搭灵感｜小个子胶囊衣橱",
+      "wordCount": 273,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 42,
+      "category": "生活",
+      "title": "自律生活｜早起可复制",
+      "wordCount": 279,
+      "qualityScore": 90,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 43,
+      "category": "美食",
+      "title": "自制｜有手就会，简单易学",
+      "wordCount": 304,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 44,
+      "category": "美妆",
+      "title": "妆容｜清透感手残党友好",
+      "wordCount": 340,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 45,
+      "category": "旅行",
+      "title": "露营｜过夜露营选址技巧",
+      "wordCount": 195,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 46,
+      "category": "数码",
+      "title": "APP推荐学生党",
+      "wordCount": 230,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 47,
+      "category": "穿搭",
+      "title": "穿搭灵感｜标准身材显高技巧",
+      "wordCount": 276,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 48,
+      "category": "生活",
+      "title": "租房改造｜改造清单",
+      "wordCount": 269,
+      "qualityScore": 90,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 49,
+      "category": "美食",
+      "title": "一周菜单计划表",
+      "wordCount": 310,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 50,
+      "category": "美妆",
+      "title": "护肤｜推荐",
+      "wordCount": 335,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 51,
+      "category": "旅行",
+      "title": "毕业旅行攻略",
+      "wordCount": 187,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 52,
+      "category": "数码",
+      "title": "耳机横评推荐",
+      "wordCount": 236,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 53,
+      "category": "穿搭",
+      "title": "穿搭灵感｜O型显瘦指南",
+      "wordCount": 285,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 54,
+      "category": "生活",
+      "title": "书单推荐｜哲学年度十佳",
+      "wordCount": 265,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 55,
+      "category": "美食",
+      "title": "自制｜有手就会",
+      "wordCount": 302,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 56,
+      "category": "美妆",
+      "title": "好物分享｜无限回购性价比之王",
+      "wordCount": 331,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 57,
+      "category": "旅行",
+      "title": "小众目的地住宿推荐",
+      "wordCount": 191,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 58,
+      "category": "数码",
+      "title": "效率工具｜自媒体运营实测",
+      "wordCount": 235,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 59,
+      "category": "穿搭",
+      "title": "配饰魔法｜袜子细节技巧",
+      "wordCount": 276,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 60,
+      "category": "生活",
+      "title": "书单推荐｜历史书单",
+      "wordCount": 271,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 61,
+      "category": "美食",
+      "title": "一周菜单食谱",
+      "wordCount": 304,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 62,
+      "category": "美妆",
+      "title": "好物分享｜踩雷预警真实体验",
+      "wordCount": 345,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 63,
+      "category": "旅行",
+      "title": "露营｜过夜露营选址技巧",
+      "wordCount": 179,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 64,
+      "category": "数码",
+      "title": "APP推荐评测",
+      "wordCount": 226,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 65,
+      "category": "穿搭",
+      "title": "4季通用30天计划",
+      "wordCount": 284,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 66,
+      "category": "生活",
+      "title": "自律生活｜复盘真实经历",
+      "wordCount": 166,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 67,
+      "category": "美食",
+      "title": "自制｜复刻版！比外面好吃",
+      "wordCount": 298,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 68,
+      "category": "美妆",
+      "title": "护肤｜精简护肤回购清单",
+      "wordCount": 343,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 69,
+      "category": "旅行",
+      "title": "露营｜夏日露营安全须知",
+      "wordCount": 200,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 70,
+      "category": "数码",
+      "title": "效率工具｜项目管理合集",
+      "wordCount": 255,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 71,
+      "category": "穿搭",
+      "title": "穿搭灵感｜小个子显瘦指南",
+      "wordCount": 291,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 72,
+      "category": "生活",
+      "title": "租房改造｜厨房改造记录",
+      "wordCount": 258,
+      "qualityScore": 90,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 73,
+      "category": "美食",
+      "title": "高蛋白吃什么",
+      "wordCount": 307,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 74,
+      "category": "美妆",
+      "title": "护肤｜空瓶记避雷指南",
+      "wordCount": 333,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 75,
+      "category": "旅行",
+      "title": "露营｜春日露营美食攻略",
+      "wordCount": 199,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 76,
+      "category": "数码",
+      "title": "手机推荐推荐",
+      "wordCount": 225,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 77,
+      "category": "穿搭",
+      "title": "极简衣橱搭配示范",
+      "wordCount": 282,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 78,
+      "category": "生活",
+      "title": "书单推荐｜自我提升豆瓣高分",
+      "wordCount": 265,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 79,
+      "category": "美食",
+      "title": "减脂餐打卡第X天",
+      "wordCount": 307,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 80,
+      "category": "美妆",
+      "title": "妆容｜纯欲风手残党友好",
+      "wordCount": 332,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 81,
+      "category": "旅行",
+      "title": "特种兵式行程安排",
+      "wordCount": 193,
+      "qualityScore": 84,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 82,
+      "category": "数码",
+      "title": "效率工具学生党",
+      "wordCount": 227,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 83,
+      "category": "穿搭",
+      "title": "英伦风购物清单",
+      "wordCount": 285,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 84,
+      "category": "生活",
+      "title": "书单推荐｜情感书单",
+      "wordCount": 267,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 85,
+      "category": "美食",
+      "title": "探店｜本地人推荐，值了",
+      "wordCount": 295,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 86,
+      "category": "美妆",
+      "title": "护肤｜爱用物拔草",
+      "wordCount": 327,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 87,
+      "category": "旅行",
+      "title": "露营｜Glamping攻略",
+      "wordCount": 181,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 88,
+      "category": "数码",
+      "title": "耳机横评办公必备",
+      "wordCount": 229,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 89,
+      "category": "穿搭",
+      "title": "配饰魔法｜包包选择进阶玩法",
+      "wordCount": 280,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 90,
+      "category": "生活",
+      "title": "书单推荐｜传记本月书单",
+      "wordCount": 275,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 91,
+      "category": "美食",
+      "title": "上班族带饭分享",
+      "wordCount": 301,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 92,
+      "category": "美妆",
+      "title": "好物分享｜无限回购合集",
+      "wordCount": 335,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 93,
+      "category": "旅行",
+      "title": "枫叶打卡",
+      "wordCount": 199,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 94,
+      "category": "数码",
+      "title": "效率工具｜开发工具合集",
+      "wordCount": 226,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 95,
+      "category": "穿搭",
+      "title": "配饰魔法｜基础款如何靠配饰提升技巧",
+      "wordCount": 279,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 96,
+      "category": "生活",
+      "title": "书单推荐｜成长读书笔记",
+      "wordCount": 273,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 97,
+      "category": "美食",
+      "title": "间歇性断食攻略",
+      "wordCount": 308,
+      "qualityScore": 89,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 98,
+      "category": "美妆",
+      "title": "妆容｜日常通勤教程",
+      "wordCount": 331,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 99,
+      "category": "旅行",
+      "title": "自由行攻略",
+      "wordCount": 188,
+      "qualityScore": 80,
+      "status": "PASS",
+      "forbiddenWords": []
+    },
+    {
+      "index": 100,
+      "category": "数码",
+      "title": "HiFi推荐",
+      "wordCount": 267,
+      "qualityScore": 85,
+      "status": "PASS",
+      "forbiddenWords": []
+    }
+  ]
+}
